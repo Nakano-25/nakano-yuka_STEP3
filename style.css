@@ -1,0 +1,37 @@
+header{
+    width: 750px;
+    height: 70px;
+    background-color: #fff238;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav{
+    width: 200px;
+    height: 330px;
+    background-color: #7fffd4;
+    float: left;
+}
+
+main{
+    width: 550px;
+    height: 350px;
+    background-color: #ffebc3;
+    float: left;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+footer{
+    width: 750px;
+    height: 50px;
+    background-color: #c7c7c7;
+}
+
+.container{
+    width: 750px;
+    height: 330px;
+    overflow: hidden;
+}

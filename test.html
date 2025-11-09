@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>お問い合わせフォーム</title>
+  <link rel="stylesheet" href="test.css">
+</head>
+<body>
+<header>
+  <h2>世界一甘いお店</h2>
+</header>
+<div class="container">
+ <nav>
+   <ul>
+     <li><a href="index.html">トップ</a></li>
+     <li><a href="news.html">新着情報</a></li>
+     <li><a href="sweets.html">おすすめのスイーツ</a></li>
+     <li><a href="test.html">お問い合わせ</a></li>
+   </ul>
+ </nav>
+ <main>
+   <form method="post">
+   <div class="form-box">
+     <table border="4">
+       <tr>
+         <th colspan="2">お名前</th>
+         <td><input type="text" name="name" size="40"></td>
+       </tr>
+       <tr>
+         <th colspan="2">近くのお店</th>
+         <td><select id="area" name="area">
+             <option value="hokkaido-tohoku">北海道・東北</option>
+             <option value="kanto">関東</option>
+             <option value="chubu">中部</option>
+             <option value="kansai">関西</option>
+             <option value="chugoku-shikoku">中国・四国</option>
+             <option value="kyushu-okinawa">九州・沖縄</option>
+             </select>
+         </td>
+       </tr>
+       <tr>
+         <th colspan="2">電話</th>
+         <td><input type="tel" name="tel" size="40"></td>
+       </tr>
+       <tr>
+         <th colspan="2">メールアドレス</th>
+         <td><input type="email" name="email" size="40"></td>
+       </tr>
+       <tr>
+         <th colspan="2">お問い合わせ種別</th>
+         <td><input type="radio">商品について
+             <input type="radio">従業員について</td>
+       </tr>
+       <tr>
+         <th colspan="2">お問い合わせ内容</th>
+         <td><textarea name="description" cols="30" rows="5" placeholder="詳細を入力してください"></textarea></td>
+      </tr>
+     </table>
+     <div class="button-row">
+       <button type="submit">送信</button>
+     </div>
+   </div>
+   </form>
+ </main>
+</div>
+<footer></footer>
+</body>
+</html>
